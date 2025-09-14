@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+/* ESTILO DO HEADER */
+header{
+    width: 100%;
+    height: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background: rgb(66, 66, 66) url(../assets/imagens/bg.png) no-repeat center;
+
+}
+
+header img{
+    width: 142px;
+    border-radius: 50%;
+}
+
+header img:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+
+}
+
+header h1{
+    margin: 10px 0px;
+}
+
+header .funcionamento{
+    background-color: rgb(0, 177, 0);
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+
+}
+
+header .funcionamento:hover{
+    transform: scale(1.07);
+    transition: 0.3s;
+
+}
+
+/* FIM DO ESTILO DO HEADER  */
+
+/* ESTILO DO MENU */
+
+h2{
+    font-size: 1.7em;
+    font-weight: bolder;
+    text-align: center;
+    margin: 20px 0px;
+
+}
+
+main.menu{
+    padding: 0px 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+
+    @media screen and (max-width: 835px) {
+        grid-template-columns: 1fr;
+    }
+
+    @media screen and (min-width: 1440px) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+.burger{
+    display: flex;
+    gap: 10px;
+
+}
+
+.burger img{
+    width: 130px;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.479);
+
+}
+
+.burger img:hover{
+    transform: scale(1.1);
+    transition: 0.2s;
+
+}
+
+.burger-info h3{
+    font-size: 1.4em;
+
+}
+
+.burger-info p{
+    font-weight: 550;
+    line-height: 1.4em;
+
+}
+
+.burger-info .botao{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 10px;
+
+}
+
+.burger button{
+    background-color: rgb(46, 46, 46);
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+.burger button:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+
+}
+
+.burger i{
+    color: white;
+    font-size: 1.3em;
+
+}
+
+/* FIM DO ESTILO DO MENU */
